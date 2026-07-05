@@ -132,7 +132,7 @@ button.button-danger {
 
 }
 
-.red{
+.red,.error{
     background-color: #FEE2E2;
     color: #991B1B;
 }
@@ -140,17 +140,17 @@ button.button-danger {
     color: #1F2937;
     background-color: #F3F4F6;
 }
-.yellow{
+.yellow,.warning{
     color: #92400E;
     background-color: #FEF3C7;
 
 }
-.green {
+.green,.success {
     color: #065F46;
     background-color: #D1FAE5;
 
 }
-.blue {
+.blue,.neutral {
     color: #1E40AF;
     background-color: #DBEAFE;
 
@@ -168,5 +168,44 @@ button.button-danger {
 .pink {
     color: #9D174D;
     background-color: #FCE7F3;
+
+}
+.banner-container {
+    padding: 16px;
+    margin-block: 10px;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+}
+.title-container {
+    display: flex;
+    gap: 12px;
+}
+
+.text-container > h3 {
+    margin-bottom: 8px;
+    margin-top: 0;
+    font-weight: 600;
+}
+.banner-text {
+    margin: 0;
+}
+.icon > svg{
+    width: 20px;
+    height: 20px;    
+}
+.success-icon {
+    color: #34D399;
+}
+.warning-icon{
+    color: #FBBF24;
+
+}
+.error-icon{
+    color: #F87171;
+
+}
+.netrual-icon{
+    color: #60A5FA;
 
 }
