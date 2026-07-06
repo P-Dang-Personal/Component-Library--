@@ -209,12 +209,16 @@ button.button-danger {
     color: #60A5FA;
 
 }
+.component-container {
+    width: 100%;
+}
 section{
     display: flex;
     gap: 8px;
     justify-content: space-between;
     align-items: center;
     margin-block:20px;
+    width: 100%;
 }
 .card {
     position: relative;
