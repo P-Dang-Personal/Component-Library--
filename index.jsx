@@ -3,13 +3,16 @@ import ReactDOM from "react-dom/client";
 import Badge from "./components/Badge/Badge";
 import Banner from "./components/Banner/Banner";
 import Card from "./components/Card/Card";
+import Testimonial from "./components/Testimonial/Testimonial";
 import brandIcon from "/icons/brandIcon.png";
 import { FaAmazon } from "react-icons/fa";
 import { FaBandcamp } from "react-icons/fa";
+import headshot1 from "./images/headshot1.jpg"
 
 function App() {
   return (
     <>
+
       <section>
         <div className="component-container">
           <Badge color="green" shape="square">
@@ -80,6 +83,8 @@ function App() {
           text="Ac tincidunt sapien vehicula erat auctor pellentesque rhoncus. Et magna sit morbi lobortis."
         />
       </section>
+          <Testimonial image={headshot1} text="Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed urna nulla vitae laoreet augue. Amet feugiat est integer dolor auctor adipiscing nunc urna, sit. " name="May Andersons" role="Workcation, CTO" />
+    <Testimonial text="Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed urna nulla vitae laoreet augue. Amet feugiat est integer dolor auctor adipiscing nunc urna, sit. " name="May Andersons" role="Workcation, CTO" />
     </>
   );
 }
