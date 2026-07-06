@@ -2,9 +2,16 @@ import React from "react";
 import ReactDOM from "react-dom/client";
 import Badge from "./components/Badge/Badge";
 import Banner from "./components/Banner/Banner";
+import Card from "./components/Card/Card";
+import brandIcon from '/icons/brandIcon.png';
+import { FaAmazon } from "react-icons/fa";
+import { FaBandcamp } from "react-icons/fa";
+
+
 function App() {
   return (
     <>
+    <section>
       <div>
         <Badge color="green" shape="square">
           Badge Text
@@ -25,6 +32,8 @@ function App() {
           Warning!
         </Badge>
       </div>
+      </section>
+      <section>
       <div>
         <Banner
           status="success"
@@ -51,6 +60,12 @@ function App() {
         <Banner status="error" title="There is a problem with your application" />
         <Banner status="neutral" title="Update Available" />
       </div>
+      </section>
+      <section className="card-section">
+      <Card icon={<FaBandcamp />} title='Easy Deployment' text='Ac tincidunt sapien vehicula erat auctor pellentesque rhoncus. Et magna sit morbi lobortis.' />
+      <Card icon={<FaBandcamp />} title='Easy Deployment' text='Ac tincidunt sapien vehicula erat auctor pellentesque rhoncus. Et magna sit morbi lobortis.' />
+      <Card icon={<FaBandcamp />} title='Easy Deployment' text='Ac tincidunt sapien vehicula erat auctor pellentesque rhoncus. Et magna sit morbi lobortis.' />
+      </section>
     </>
   );
 }
